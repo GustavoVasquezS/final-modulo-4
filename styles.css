@@ -1,0 +1,50 @@
+/* Defino el diseño general de la página: fuente, ancho máximo y fondo */
+body {
+	font-family: Arial, sans-serif;
+	max-width: 800px;
+	margin: 40px auto;
+	padding: 20px;
+	background: #f5f5f5;
+}
+
+/* Centro el título y le doy un color oscuro */
+h1 {
+	text-align: center;
+	color: #222;
+}
+
+/* Organizo los botones en fila con espacio entre ellos */
+.botones {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	justify-content: center;
+	margin: 24px 0;
+}
+
+/* Estilo visual de cada botón: color, forma y cursor de mano */
+button {
+	padding: 10px 18px;
+	background: #0078d4;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+/* Oscurezco el botón cuando el usuario pasa el mouse por encima */
+button:hover {
+	background: #005a9e;
+}
+
+/* Estilo del área donde se muestran los resultados */
+#resultado {
+	background: white;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	padding: 20px;
+	min-height: 120px;
+	font-size: 14px;
+	line-height: 1.8;
+}
